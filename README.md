@@ -5,6 +5,7 @@ mean discrepancy (MMD), followed by participant-specific neural ODEs for
 the time-varying mixture weights. Includes PEDAP glucose-monitoring data
 analyses and synthetic experiments.
 
+
 <p align="center">
   <img src="assets/distribution_evolution.gif" width="32%" alt="Animated Gaussian components and mixture-weight trajectories in a synthetic example">
 </p>
@@ -23,6 +24,33 @@ from left to right. Each animation shows observed weekly CGM histograms,
 fitted glucose densities and their Gaussian component contributions (top),
 and mixture-weight trajectories during follow-up (bottom).*
 
+
+## Key Results
+
+- **Large-scale longitudinal data:** 2.3 million glucose sensor observations
+  from 102 participants in a randomized clinical trial, comprising 1,169
+  weekly observation blocks.
+- **Continuous-time distributional modeling:** joint estimation of a shared
+  Gaussian mixture dictionary and participant-specific neural ODE trajectories
+  from irregularly observed longitudinal data.
+- **Numerical optimization:** GPU-enabled gradient-based optimization,
+  constrained quadratic programming, closed-form kernel integrals,
+  and memory-efficient blockwise kernel computations.
+- **Improved trajectory fitting:** approximately 50% reduction in univariate
+  trajectory fitting error using Fourier time features.
+- **Statistical inference:** functional two-sample testing using maximum mean
+  discrepancy.
+- **Reproducible research pipeline:** raw data processing, quality control,
+  dataset fingerprinting, experiment caching, and automated tests.
+
+  ## Recognition
+
+- Best Student Paper Award, 2025 IMS International Conference on
+  Statistics and Data Science (ICSDS).
+- Preprint: [Continuous-time learning of probability distributions:
+  A case study in a digital trial of young children with type 1 diabetes](https://arxiv.org/abs/2603.24427).
+
+  
 
 ## How the model works
 
