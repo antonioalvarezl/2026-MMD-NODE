@@ -6,25 +6,6 @@ the time-varying mixture weights. Includes PEDAP glucose-monitoring data
 analyses and synthetic experiments.
 
 
-<p align="center">
-  <img src="assets/distribution_evolution.gif" width="32%" alt="Animated Gaussian components and mixture-weight trajectories in a synthetic example">
-</p>
-
-*A synthetic example: Gaussian component contributions (top) and their
-time-varying mixture weights (bottom).*
-
-<p align="center">
-  <img src="assets/patient_16.gif" width="32%" alt="Participant 16 (Treatment): weekly CGM histograms, fitted glucose densities and mixture-weight trajectories">
-  <img src="assets/patient_26.gif" width="32%" alt="Participant 26 (Treatment): weekly CGM histograms, fitted glucose densities and mixture-weight trajectories">
-  <img src="assets/patient_39.gif" width="32%" alt="Participant 39 (Control): weekly CGM histograms, fitted glucose densities and mixture-weight trajectories">
-</p>
-
-*Clinical examples: participants 16 and 26 (Treatment) and 39 (Control),
-from left to right. Each animation shows observed weekly CGM histograms,
-fitted glucose densities and their Gaussian component contributions (top),
-and mixture-weight trajectories during follow-up (bottom).*
-
-
 ## Key Results
 
 - **Large-scale longitudinal data:** 2.3 million glucose sensor observations
@@ -43,14 +24,47 @@ and mixture-weight trajectories during follow-up (bottom).*
 - **Reproducible research pipeline:** raw data processing, quality control,
   dataset fingerprinting, experiment caching, and automated tests.
 
-  ## Recognition
+  <table>
+  <tr>
+    <td width="65%" valign="middle">
+      <h2>Recognition</h2>
+      <ul>
+        <li>
+          <strong>Best Student Paper Award</strong>,
+          2025 IMS International Conference on
+          Statistics and Data Science (ICSDS).
+        </li>
+        <li>
+          Preprint: <a href="https://arxiv.org/abs/2603.24427">
+          Continuous-time learning of probability distributions:
+          A case study in a digital trial of young children
+          with type 1 diabetes</a>.
+        </li>
+      </ul>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="assets/distribution_evolution.gif" width="100%"
+           alt="Synthetic example of time-varying Gaussian mixtures">
+      <br>
+      <sub>Gaussian components and their time-varying mixture weights.</sub>
+    </td>
+  </tr>
+</table>
 
-- Best Student Paper Award, 2025 IMS International Conference on
-  Statistics and Data Science (ICSDS).
-- Preprint: [Continuous-time learning of probability distributions:
-  A case study in a digital trial of young children with type 1 diabetes](https://arxiv.org/abs/2603.24427).
+## Clinical application
 
-  
+<p align="center">
+  <img src="assets/patient_16.gif" width="32%" alt="Participant 16 (Treatment): weekly CGM histograms, fitted glucose densities and mixture-weight trajectories">
+  <img src="assets/patient_26.gif" width="32%" alt="Participant 26 (Treatment): weekly CGM histograms, fitted glucose densities and mixture-weight trajectories">
+  <img src="assets/patient_39.gif" width="32%" alt="Participant 39 (Control): weekly CGM histograms, fitted glucose densities and mixture-weight trajectories">
+</p>
+
+*Clinical examples: participants 16 and 26 (Treatment) and 39 (Control),
+from left to right. Each animation shows observed weekly CGM histograms,
+fitted glucose densities and their Gaussian component contributions (top),
+and mixture-weight trajectories during follow-up (bottom).*
+
+
 
 ## How the model works
 
