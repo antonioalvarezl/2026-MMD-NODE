@@ -11,9 +11,9 @@ analyses and synthetic experiments.
 - **Large-scale longitudinal data:** 2.3 million glucose sensor observations
   from 102 participants in a randomized clinical trial, comprising 1,169
   weekly observation blocks.
-- **Continuous-time distributional modeling:** joint estimation of a shared
-  Gaussian mixture dictionary and participant-specific neural ODE trajectories
-  from irregularly observed longitudinal data.
+- **Continuous-time distributional modeling:** two-stage estimation
+  of a shared Gaussian mixture dictionary and participant-specific
+  neural ODE trajectories from irregularly observed longitudinal data.
 - **Numerical optimization:** GPU-enabled gradient-based optimization,
   constrained quadratic programming, closed-form kernel integrals,
   and memory-efficient blockwise kernel computations.
