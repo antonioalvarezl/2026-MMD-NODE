@@ -112,7 +112,8 @@ def mmd_gmm_fit(
     fixed_covs: Optional[np.ndarray] = None,
     lambda_ridge: float = 0.0,
     seed: int = 0,
-    covariance_floor: float = 1e-2
+    covariance_floor: float = 1e-2,
+    device: Optional[torch.device] = None,
 ) -> FitResult:
     """
     Fit a Gaussian Mixture Model using MMD-based objective.
@@ -122,9 +123,11 @@ def mmd_gmm_fit(
     2. Update global means/covariances via gradient descent (if not fixed)
     
     Components are sorted by mean value before returning to ensure
-    consistent ordering across runs and patients.
+    consistent ordering across runs and patients. The global gradient update
+    uses the requested torch device, defaulting to CUDA when available.
     """
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    if device is None:
+        device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     if verbose:
         print(f"[INFO] Using device: {device}")
     

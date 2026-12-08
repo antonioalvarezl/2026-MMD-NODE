@@ -17,8 +17,6 @@ from torch import optim
 from typing import Dict, Any, List, Tuple, Optional
 
 from Utils.IO_utils import load_experiment, save_json
-from Visualization.gifs import gif, gif_error
-from Visualization.plots import plot_training, plot_traj, plot_sumweights
 from Utils.NODE_utils import build_time_grids, time_transformation
 
 
@@ -263,6 +261,9 @@ def _generate_plots(pred_traj: np.ndarray, obs_w: torch.Tensor,
                     best_means: np.ndarray, best_covs: np.ndarray,
                     loss_history: Optional[List[float]]) -> None:
     """Generate diagnostic plots."""
+    from Visualization.gifs import gif, gif_error
+    from Visualization.plots import plot_training, plot_traj, plot_sumweights
+
     pred_np = pred_traj[:, 0, :] if pred_traj.ndim == 3 else pred_traj
     t_grid_np = t_grid.cpu().numpy()
     t_i_np = t_i.cpu().numpy()

@@ -110,6 +110,18 @@ pip install -r requirements.txt
 Reading the clinical Parquet files also requires a pandas-compatible
 Parquet engine, such as `pyarrow`.
 
+## Quick synthetic example and benchmark
+
+The example generates its own data and prints fitted and true mixture weights
+in about 11 seconds on an Apple M1 CPU. The benchmark measures runtime and peak
+memory for the same fit on CPU and available GPUs (CUDA or Apple MPS).
+[Benchmark results and methodology](docs/synthetic_benchmark.md).
+
+```bash
+python3 examples/quick_synthetic.py
+python3 scripts/benchmark_synthetic.py
+```
+
 ## Data
 
 `PEDAP_benchmark.zip` contains the three original source files used in the
