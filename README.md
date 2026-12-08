@@ -93,7 +93,7 @@ Fitting has two stages:
 
 $$
 \frac{d u(t)}{dt}=v_\phi(u(t),t),
-\qquad \alpha(t)=\operatorname{softmax}(u(t)).
+\qquad \alpha(t)=softmax(u(t)).
 $$
 
 The ODE is trained against the locally fitted weights. It provides a smooth
